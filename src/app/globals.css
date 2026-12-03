@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #000000;
+  --surface: #161616;
+  --line: #2e2e2e;
+  --text: #ffffff;
+  --muted: #bdbdbd;
+  --cyan: #008b8b;
+  --cyan-soft: #5fd0d0;
+  --amber: #f2b134;
+  --green: #3ddc84;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-cyan: var(--cyan);
+  --color-cyan-soft: var(--cyan-soft);
+  --color-amber: var(--amber);
+  --color-green: var(--green);
+  --font-display: var(--font-space-grotesk), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, Consolas, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display);
+  line-height: 1.55;
+}
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.typed-letter {
+  position: relative;
+  animation: typed-show 1ms linear var(--delay) backwards;
+}
+
+.typed-letter::after {
+  content: "";
+  position: absolute;
+  top: 0.1em;
+  bottom: 0.1em;
+  left: 100%;
+  width: 0.07em;
+  background: var(--cyan);
+  opacity: 0;
+  animation: typed-caret var(--step) steps(1) var(--delay);
+}
+
+.typed-letter-last::after {
+  animation: typed-blink 1s steps(1) var(--delay) infinite;
+}
+
+@keyframes typed-show {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes typed-caret {
+  from,
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes typed-blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+  .typed-letter,
+  .typed-letter::after {
+    animation: none !important;
+  }
+}
