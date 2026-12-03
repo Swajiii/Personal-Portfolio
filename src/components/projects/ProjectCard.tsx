@@ -1,6 +1,6 @@
+import Tag from "@/components/ui/Tag";
 import type { Project } from "@/data/projects";
 import ProjectImage from "./ProjectImage";
-import Tag from "./Tag";
 
 export default function ProjectCard({ name, description, tags, image, github, live }: Project) {
   const links = [
