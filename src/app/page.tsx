@@ -1,4 +1,7 @@
+import About from "@/components/about/About";
 import WorkExperience from "@/components/experience/WorkExperience";
+import Footer from "@/components/footer/Footer";
+import Gallery from "@/components/gallery/Gallery";
 import Hero from "@/components/hero/Hero";
 import Navbar from "@/components/navbar/Navbar";
 import Projects from "@/components/projects/Projects";
@@ -15,7 +18,10 @@ export default function Home() {
         <Qualifications />
         <WorkExperience />
         <Projects />
+        <About />
+        <Gallery />
       </main>
+      <Footer />
     </>
   );
 }

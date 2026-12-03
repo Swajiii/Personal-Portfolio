@@ -8,6 +8,7 @@
   --muted: #bdbdbd;
   --cyan: #008b8b;
   --cyan-soft: #5fd0d0;
+  --cyan-dark: #006b6b;
   --amber: #f2b134;
   --green: #3ddc84;
 }
@@ -20,6 +21,7 @@
   --color-muted: var(--muted);
   --color-cyan: var(--cyan);
   --color-cyan-soft: var(--cyan-soft);
+  --color-cyan-dark: var(--cyan-dark);
   --color-amber: var(--amber);
   --color-green: var(--green);
   --font-display: var(--font-space-grotesk), "Helvetica Neue", Arial, sans-serif;
